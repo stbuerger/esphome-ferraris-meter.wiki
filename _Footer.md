@@ -1,1 +1,1 @@
-.. not yet finnished
+.. not completed yet
